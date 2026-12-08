@@ -12,5 +12,71 @@
     "market": "德国"
   },
   "parent": "index.json",
-  "sections": {}
+  "sections": {
+    "rich_text_Tzri4": {
+      "type": "rich-text",
+      "disabled": false,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "header-8492ea85d60ff0ed98cd2e4502a057ee": null,
+        "padding_top": 40,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "heading_tQydG": {
+          "type": "heading",
+          "disabled": false,
+          "settings": {
+            "heading": "德国可见",
+            "heading_size": "h1"
+          }
+        },
+        "text_tp3RW": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>"
+          }
+        },
+        "button_xxQUn": {
+          "type": "button",
+          "disabled": false,
+          "settings": {
+            "header-85bc0cba63a879c99ba86db6c4431907": null,
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "header-9cd3bf34493d249e19cde897d53e2579": null,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_tQydG",
+        "text_tp3RW",
+        "button_xxQUn"
+      ],
+      "name": "t:sections.rich-text.presets.name"
+    },
+    "video": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    }
+  },
+  "order": [
+    "image_banner",
+    "rich_text",
+    "featured_collection",
+    "collage",
+    "video",
+    "multicolumn",
+    "custom_liquid_dgXqte",
+    "rich_text_Tzri4"
+  ]
 }
