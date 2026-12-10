@@ -14,9 +14,69 @@
   "parent": "index.json",
   "sections": {
     "image_banner": {
-      "disabled": false,
+      "disabled": true,
       "settings": {},
       "blocks": {}
+    },
+    "rich_text_RhTGR": {
+      "type": "rich-text",
+      "disabled": false,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "header-2b240bf56ab01f9e03ab90cc2e5e421b": null,
+        "padding_top": 40,
+        "padding_bottom": 52
+      },
+      "blocks": {
+        "heading_FYGJF": {
+          "type": "heading",
+          "disabled": false,
+          "settings": {
+            "heading": "Talk about your brand",
+            "heading_size": "h1"
+          }
+        },
+        "text_J7DCL": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>"
+          }
+        },
+        "button_DtV77": {
+          "type": "button",
+          "disabled": false,
+          "settings": {
+            "header-e1e6e5054ed0c67125afe86ecd0e5af7": null,
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "header-e4efe4f74daf3918aeadf79c707e29b8": null,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_FYGJF",
+        "text_J7DCL",
+        "button_DtV77"
+      ],
+      "name": "t:sections.rich-text.presets.name"
     }
-  }
+  },
+  "order": [
+    "image_banner",
+    "rich_text",
+    "featured_collection",
+    "collage",
+    "video",
+    "multicolumn",
+    "custom_liquid_dgXqte",
+    "rich_text_RhTGR"
+  ]
 }
