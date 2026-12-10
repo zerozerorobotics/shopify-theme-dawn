@@ -14,6 +14,9 @@
     },
     "德国": {
       "parent": "@default"
+    },
+    "日本": {
+      "parent": "@default"
     }
   }
 }
